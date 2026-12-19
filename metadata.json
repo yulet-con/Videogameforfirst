@@ -1,0 +1,6 @@
+{
+  "name": "FUGA 3D: Bloque Cero",
+  "description": "Juego 3D multijugador de fuga carcelaria. Explora toda la prisión, esquiva obstáculos, recoge monedas para herramientas y poderes, derrota al último policía para obtener la única llave y escapa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
